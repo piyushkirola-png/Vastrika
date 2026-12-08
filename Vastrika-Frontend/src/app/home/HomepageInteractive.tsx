@@ -1,22 +1,27 @@
 'use client';
 
+import MarqueeStrip from './MarqueeStrip';
 import HeroSlider from './HeroSlider';
 import OccasionGrid from './OccasionGrid';
 import DealsOfTheDay from './DealsOfTheDay';
-import HeroBanner2 from './HeroBanner2';
+import TrioBanner from './TrioBanner';
 import NewArrivals from './NewArrivals';
 import CategoriesSection from './CategoriesSection';
+import PromoStrip from './PromoStrip';
 import BestSellers from './BestSellers';
 
 const HomepageInteractive = () => {
   return (
     <main>
+      <MarqueeStrip />
       <HeroSlider />
       <OccasionGrid />
       <DealsOfTheDay />
-      <HeroBanner2 />
+      <TrioBanner />
       <NewArrivals />
       <CategoriesSection />
+      <PromoStrip />
+
       <BestSellers />
     </main>
   );

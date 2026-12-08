@@ -66,6 +66,7 @@ const ProductGrid = ({ products }: ProductGridProps) => {
               discount={discount}
               showThumbnails={false}
               animationDelay={index * 50}
+              sizes={product.sizes}
             />
           );
         })}

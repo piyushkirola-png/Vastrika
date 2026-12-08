@@ -4,92 +4,22 @@ import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
-type Position =
-  | 'top-right'
-  | 'middle-left'
-  | 'bottom-right'
-  | 'bottom-left'
-  | 'bottom-left-spaced';
-
 interface Slide {
   id: number;
   image: string;
   alt: string;
-  buttonText: string;
   link: string;
-  buttonClass: string;
-  position: Position;
-  extraButtonClass?: string;
 }
 
 const slides: Slide[] = [
-  {
-    id: 1,
-    image: '/assets/images/hero/background-1.webp',
-    alt: 'Hero 1',
-    buttonText: 'SHOP NOW',
-    link: '/products',
-    buttonClass:
-      'bg-white text-[#1A1A2E] hover:bg-[#E63946] hover:text-white',
-    position: 'top-right',
-  },
-  {
-    id: 2,
-    image: '/assets/images/hero/background-2.webp',
-    alt: 'Hero 2',
-    buttonText: 'EXPLORE MORE',
-    link: '/products',
-    buttonClass:
-      'bg-[#6B4226] text-white hover:bg-[#4E2F1B]',
-    position: 'middle-left',
-    extraButtonClass: 'rounded-full',
-  },
-  {
-    id: 3,
-    image: '/assets/images/hero/background-3.webp',
-    alt: 'Hero 3',
-    buttonText: 'DISCOVER NOW',
-    link: '/products',
-    buttonClass:
-      'bg-white text-[#1A1A2E] hover:bg-[#E63946] hover:text-white',
-    position: 'bottom-right',
-  },
-  {
-    id: 4,
-    image: '/assets/images/hero/background-4.webp',
-    alt: 'Hero 4',
-    buttonText: 'SHOP THE EDIT',
-    link: '/products',
-    buttonClass:
-      'bg-[#E8C77A] text-[#1A1A2E] hover:bg-[#D4AE56]',
-    position: 'bottom-left-spaced',
-  },
-  {
-    id: 5,
-    image: '/assets/images/hero/background-5.webp',
-    alt: 'Hero 5',
-    buttonText: 'EXPLORE NOW',
-    link: '/products',
-    buttonClass:
-      'bg-black text-white hover:bg-[#333]',
-    position: 'bottom-left',
-  },
+  { id: 1, image: '/assets/images/hero/background-1.png', alt: 'Hero 1', link: '/products' },
+  { id: 2, image: '/assets/images/hero/background-2.webp', alt: 'Hero 2', link: '/products' },
+  { id: 3, image: '/assets/images/hero/background-3.png', alt: 'Hero 3', link: '/products' },
+  { id: 4, image: '/assets/images/hero/background-4.png', alt: 'Hero 4', link: '/products' },
+  { id: 5, image: '/assets/images/hero/background-5.png', alt: 'Hero 5', link: '/products' },
 ];
 
 const AUTO_PLAY_MS = 5000;
-
-const positionClasses: Record<Position, string> = {
-  'top-right':
-    'absolute top-6 right-6 sm:top-8 sm:right-8 md:top-10 md:right-12',
-  'middle-left':
-    'absolute top-1/2 left-6 -translate-y-1/2 sm:left-8 md:left-12',
-  'bottom-right':
-    'absolute bottom-6 right-6 sm:bottom-8 sm:right-8 md:bottom-10 md:right-12',
-  'bottom-left':
-    'absolute bottom-6 left-6 sm:bottom-8 sm:left-8 md:bottom-10 md:left-12',
-  'bottom-left-spaced':
-    'absolute bottom-12 left-8 sm:bottom-16 sm:left-10 md:bottom-20 md:left-16',
-};
 
 const HeroSlider = () => {
   const [current, setCurrent] = useState(0);
@@ -99,6 +29,7 @@ const HeroSlider = () => {
       setCurrent(((index % slides.length) + slides.length) % slides.length),
     []
   );
+
   const next = useCallback(() => goTo(current + 1), [current, goTo]);
   const prev = useCallback(() => goTo(current - 1), [current, goTo]);
 
@@ -121,7 +52,8 @@ const HeroSlider = () => {
                 : 'opacity-0 z-0 absolute inset-0 pointer-events-none'
             }`}
           >
-            <div className="relative w-full">
+            {/* Wrapping the whole image in a Link makes the entire area clickable */}
+            <Link href={slide.link} className="relative block w-full cursor-pointer">
               <Image
                 src={slide.image}
                 alt={slide.alt}
@@ -131,21 +63,11 @@ const HeroSlider = () => {
                 className="block w-full h-auto"
                 sizes="100vw"
               />
-
-              {/* Per-slide button */}
-              <div className={positionClasses[slide.position]}>
-                <Link
-                  href={slide.link}
-                  className={`inline-flex items-center justify-center px-5 py-2.5 sm:px-7 sm:py-3 md:px-9 md:py-3.5 font-bold text-xs sm:text-sm md:text-base tracking-wider uppercase rounded-md shadow-lg transition-all duration-300 hover:scale-105 ${slide.buttonClass} ${slide.extraButtonClass ?? ''}`}
-                >
-                  {slide.buttonText}
-                </Link>
-              </div>
-            </div>
+            </Link>
           </div>
         ))}
 
-        {/* Arrows — overlaid on the current slide */}
+        {/* Arrows */}
         <button
           onClick={prev}
           aria-label="Previous slide"
@@ -165,7 +87,7 @@ const HeroSlider = () => {
           </svg>
         </button>
 
-        {/* Counter + dots — bottom-center */}
+        {/* Counter + dots */}
         <div className="absolute bottom-3 sm:bottom-4 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-1.5">
           <span className="text-white text-xs sm:text-sm font-semibold tracking-wide drop-shadow-md">
             {current + 1}/{slides.length}

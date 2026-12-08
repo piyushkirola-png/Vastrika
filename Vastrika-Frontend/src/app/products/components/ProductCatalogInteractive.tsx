@@ -42,6 +42,21 @@ const ProductCatalogInteractive = () => {
 
   const apiProducts: Product[] = useMemo(() => {
     if (!productsData?.data) return [];
+
+    // Helper function to parse string arrays
+    const parseArray = (val: any): string[] => {
+      if (Array.isArray(val)) return val;
+      if (typeof val === 'string' && val.trim() !== '') {
+        try {
+          const parsed = JSON.parse(val);
+          return Array.isArray(parsed) ? parsed : [val];
+        } catch {
+          return val.split(',').map((s) => s.trim());
+        }
+      }
+      return [];
+    };
+
     return productsData.data.map((product: any, index: number) => ({
       id: product.id.toString(),
       slug: product.slug || product.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
@@ -50,10 +65,10 @@ const ProductCatalogInteractive = () => {
       price: product.discount_price || product.price,
       originalPrice: product.price !== product.discount_price ? product.price : undefined,
       image: product.product_images?.[0] || '/assets/products/placeholder.jpg',
-      alt: product.description,
-      sizes: product.sizes || ['Standard'],
-      colors: product.colors || ['Default'],
-      capacity: '500ml',
+      alt: product.description || product.name,
+      sizes: parseArray(product.sizes),     // <--- Now parsing real sizes
+      colors: parseArray(product.colors),   // <--- Now parsing real colors
+      capacity: product.capacity || '500ml',
       inStock: product.stock_quantity > 0,
       rating: 4.5,
       reviewCount: 50 + (index * 13) % 200,
@@ -89,11 +104,6 @@ const ProductCatalogInteractive = () => {
       result = result.filter((p) => p.colors.some((color) => filters.colors.includes(color)));
     }
 
-    result = result.filter((p) => {
-      const capacity = parseInt(p.capacity);
-      return capacity >= filters.capacityRange[0] && capacity <= filters.capacityRange[1];
-    });
-
     result = result.filter((p) => p.price >= filters.priceRange[0] && p.price <= filters.priceRange[1]);
 
     switch (sortBy) {
@@ -124,9 +134,9 @@ const ProductCatalogInteractive = () => {
               <div className="h-10 w-32 animate-pulse rounded bg-muted" />
               <div className="h-10 w-48 animate-pulse rounded bg-muted" />
             </div>
-            <div className="grid grid-cols-2 gap-1 sm:gap-2 lg:grid-cols-5">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
               {[...Array(8)].map((_, i) => (
-                <div key={i} className="h-96 animate-pulse rounded-lg bg-muted" />
+                <div key={i} className="aspect-[4/5] animate-pulse rounded-3xl bg-muted" />
               ))}
             </div>
           </div>
@@ -171,7 +181,6 @@ const ProductCatalogInteractive = () => {
             <SortControls onSortChange={(sortBy: string) => setSortBy(sortBy as SortOption)} />
           </div>
 
-          {/* round corners via prop */}
           <ProductGrid
             products={filteredProducts}
             onAddToCart={handleAddToCart}

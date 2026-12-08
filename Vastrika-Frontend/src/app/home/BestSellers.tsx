@@ -18,7 +18,7 @@ const bestSellers: BestSeller[] = [
     title: "Men's Casual Wear",
     options: '10+ Options',
     price: 'Starting at Just Rs. 499',
-    image: '/assets/images/bestsellers/men-shirt.webp',
+    image: '/assets/images/bestsellers/men-shirt.jpg',
     link: '/products/men-apparel',
   },
   {
@@ -26,7 +26,7 @@ const bestSellers: BestSeller[] = [
     title: "Men's Ethnic Wear",
     options: '10+ Options',
     price: 'Starting at Just Rs. 699',
-    image: '/assets/images/bestsellers/men-kurta.png',
+    image: '/assets/images/bestsellers/men-kurta.jpg',
     link: '/products/men-apparel',
   },
   {
@@ -34,7 +34,7 @@ const bestSellers: BestSeller[] = [
     title: "Men's Jeans",
     options: '10+ Options',
     price: 'Starting at Just Rs. 799',
-    image: '/assets/images/bestsellers/men-jeans.png',
+    image: '/assets/images/bestsellers/men-jeans.jpg',
     link: '/products/men-apparel',
   },
   {
@@ -42,7 +42,7 @@ const bestSellers: BestSeller[] = [
     title: "Women's Casual Wear",
     options: '10+ Options',
     price: 'Starting at Just Rs. 499',
-    image: '/assets/images/bestsellers/women-shirt.png',
+    image: '/assets/images/bestsellers/women-shirt.jpg',
     link: '/products/women-apparel',
   },
   {
@@ -50,7 +50,7 @@ const bestSellers: BestSeller[] = [
     title: "Women's Ethnic Wear",
     options: '10+ Options',
     price: 'Starting at Just Rs. 699',
-    image: '/assets/images/bestsellers/women-kurta.png',
+    image: '/assets/images/bestsellers/women-kurta.jpg',
     link: '/products/women-apparel',
   },
   {
@@ -58,7 +58,7 @@ const bestSellers: BestSeller[] = [
     title: "Women's Jeans",
     options: '10+ Options',
     price: 'Starting at Just Rs. 799',
-    image: '/assets/images/bestsellers/women-jeans.png',
+    image: '/assets/images/bestsellers/women-jeans.jpg',
     link: '/products/women-apparel',
   },
 ];
@@ -87,7 +87,7 @@ const BestSellers = () => {
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 16vw"
                   onError={(e) => {
                     const target = e.target as HTMLImageElement;
-                    target.src = '/assets/images/placeholder-product.jpg';
+                    target.src = '/assets/images/strip/banner-1.webp';
                   }}
                 />
               </div>

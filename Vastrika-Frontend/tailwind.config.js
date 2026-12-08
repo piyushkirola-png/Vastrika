@@ -86,12 +86,17 @@ export default {
       transitionTimingFunction: { smooth: 'cubic-bezier(0.4, 0, 0.2, 1)' },
       transitionDuration: { smooth: '250ms' },
       keyframes: {
+        marquee: {
+          '0%': { transform: 'translateX(0%)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
         'pulse-subtle': {
           '0%, 100%': { opacity: '1' },
           '50%': { opacity: '0.8' },
         },
       },
       animation: {
+        marquee: 'marquee 20s linear infinite',
         'pulse-subtle': 'pulse-subtle 2s cubic-bezier(0.4, 0, 0.2, 1) infinite',
       },
     },
