@@ -67,7 +67,7 @@ export default function CategoriesSection() {
               <button
                 onClick={goPrev}
                 aria-label="Previous categories"
-                className="absolute -left-3 md:-left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-[#1A1A2E] hover:bg-[#F4762D] hover:text-white transition"
+                className="absolute -left-3 md:-left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-[#1A1A2E] hover:bg-[#E63946] hover:text-white transition"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -76,7 +76,7 @@ export default function CategoriesSection() {
               <button
                 onClick={goNext}
                 aria-label="Next categories"
-                className="absolute -right-3 md:-right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-[#1A1A2E] hover:bg-[#F4762D] hover:text-white transition"
+                className="absolute -right-3 md:-right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white shadow-lg text-[#1A1A2E] hover:bg-[#E63946] hover:text-white transition"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -120,8 +120,8 @@ export default function CategoriesSection() {
                   aria-label={`Go to category ${i + 1}`}
                   className={`transition-all duration-300 rounded-full ${
                     i === index
-                      ? 'w-6 h-1.5 bg-[#F4762D]'
-                      : 'w-1.5 h-1.5 bg-[#E8E4E0] hover:bg-[#F4762D]/60'
+                      ? 'w-6 h-1.5 bg-[#E63946]'
+                      : 'w-1.5 h-1.5 bg-[#E8E4E0] hover:bg-[#E63946]/60'
                   }`}
                 />
               ))}
@@ -132,7 +132,7 @@ export default function CategoriesSection() {
         <div className="text-center mt-8">
           <Link
             href="/products"
-            className="inline-flex items-center gap-2 text-[#F4762D] font-medium hover:text-[#D45A15] transition-colors"
+            className="inline-flex items-center gap-2 text-[#E63946] font-medium hover:text-[#D45A15] transition-colors"
           >
             <span>View All Categories</span>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -181,7 +181,7 @@ export default function FAQsPage() {
             <input
               type="text"
               placeholder="Search for answers..."
-              className="w-full px-4 py-3 pl-12 border border-gray-200 rounded-lg bg-white text-[#1A2A3A] placeholder:text-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#F4762D]"
+              className="w-full px-4 py-3 pl-12 border border-gray-200 rounded-lg bg-white text-[#1A2A3A] placeholder:text-[#6B7280] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
             />
             <Icon name="MagnifyingGlassIcon" size={20} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#6B7280]" />
           </div>
@@ -203,7 +203,7 @@ export default function FAQsPage() {
                         setOpenFaq(null);
                       }}
                       className={`w-full flex items-center gap-3 px-3 py-2 rounded-lg text-sm transition-smooth ${activeCategory === category.id
-                        ? 'bg-[#F4762D] text-white'
+                        ? 'bg-[#E63946] text-white'
                         : 'text-[#6B7280] hover:bg-[#F5F5F7] hover:text-[#1A2A3A]'
                         }`}
                     >
@@ -225,7 +225,7 @@ export default function FAQsPage() {
               {/* Category Title */}
               <div className="flex items-center gap-3 mb-6 pb-4 border-b border-gray-200">
                 <div className="p-2 bg-[#FFF4E5] rounded-lg">
-                  <Icon name={currentCategory?.icon as any} size={24} className="text-[#F4762D]" />
+                  <Icon name={currentCategory?.icon as any} size={24} className="text-[#E63946]" />
                 </div>
                 <div>
                   <h2 className="text-xl font-semibold text-[#1A2A3A]">{currentCategory?.name}</h2>
@@ -254,7 +254,7 @@ export default function FAQsPage() {
                         <Icon
                           name={isOpen ? 'ChevronUpIcon' : 'ChevronDownIcon'}
                           size={20}
-                          className={`flex-shrink-0 text-[#6B7280] transition-transform duration-300 ${isOpen ? 'text-[#F4762D]' : ''
+                          className={`flex-shrink-0 text-[#6B7280] transition-transform duration-300 ${isOpen ? 'text-[#E63946]' : ''
                             }`}
                         />
                       </button>
@@ -273,7 +273,7 @@ export default function FAQsPage() {
 
               {/* Still Have Questions */}
               <div className="mt-8 p-6 bg-[#F5F5F7] rounded-lg text-center">
-                <Icon name="ChatBubbleLeftRightIcon" size={28} className="mx-auto text-[#F4762D] mb-3" />
+                <Icon name="ChatBubbleLeftRightIcon" size={28} className="mx-auto text-[#E63946] mb-3" />
                 <h3 className="font-semibold text-[#1A2A3A] mb-2">Still Have Questions?</h3>
                 <p className="text-sm text-[#6B7280] mb-4">
                   Can't find what you're looking for? Our team is here to help.
@@ -281,13 +281,13 @@ export default function FAQsPage() {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <Link
                     href="/contact"
-                    className="px-6 py-2 bg-[#F4762D] text-[#1A2A3A] text-sm font-medium rounded-lg hover:scale-[0.97] transition-smooth"
+                    className="px-6 py-2 bg-[#E63946] text-[#1A2A3A] text-sm font-medium rounded-lg hover:scale-[0.97] transition-smooth"
                   >
                     Contact Us
                   </Link>
                   <a
                     href="mailto:contact@Vastrika.com"
-                    className="px-6 py-2 border border-[#F4762D] text-[#F4762D] text-sm font-medium rounded-lg hover:bg-[#FFF4E5] transition-smooth"
+                    className="px-6 py-2 border border-[#E63946] text-[#E63946] text-sm font-medium rounded-lg hover:bg-[#FFF4E5] transition-smooth"
                   >
                     Email Us
                   </a>

@@ -11,7 +11,7 @@ import Icon from '@/components/ui/AppIcon';
 
 // 10-color palette for future-proofing up to 10 categories
 const CATEGORY_COLORS = [
-  '#F4762D', // orange
+  '#E63946', // orange
   '#8B5E3C', // brown
   '#317CA2', // blue
   '#9CAF88', // sage
@@ -206,9 +206,9 @@ export default function AdminOverviewPage() {
                   <Line
                     type="monotone"
                     dataKey="revenue"
-                    stroke="#F4762D"
+                    stroke="#E63946"
                     strokeWidth={3}
-                    dot={{ r: 4, fill: '#F4762D' }}
+                    dot={{ r: 4, fill: '#E63946' }}
                     activeDot={{ r: 6 }}
                   />
                 </LineChart>

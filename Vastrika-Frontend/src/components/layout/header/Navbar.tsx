@@ -63,11 +63,11 @@ const Navbar = () => {
             onClick={closeMobileMenu}
           >
             {/* Gold Diamond with DV */}
-            <div className="w-10 h-10 bg-[#F4762D] rounded-lg flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 bg-[#E63946] rounded-lg flex items-center justify-center flex-shrink-0">
               <span className="text-[#1A1A2E] font-heading text-sm font-bold">DV</span>
             </div>
             <span className="hidden sm:block font-heading text-xl font-bold text-[#1A1A2E]">
-              Vastrika<span className="text-[#F4762D]"></span>
+              Vastrika<span className="text-[#E63946]"></span>
             </span>
           </Link>
 
@@ -287,7 +287,7 @@ const Navbar = () => {
           <nav className="fixed left-0 top-0 z-[300] h-screen w-56 overflow-y-auto bg-card shadow-elevation-4 md:hidden">
             <div className="flex items-center justify-between p-4 border-b border-border">
               <span className="font-heading text-lg font-bold text-[#1A1A2E]">
-                Vastrika<span className="text-[#F4762D]"></span>
+                Vastrika<span className="text-[#E63946]"></span>
               </span>
               <button onClick={closeMobileMenu} className="flex h-8 w-8 items-center justify-center rounded-md text-foreground hover:bg-muted">
                 <Icon name="XMarkIcon" size={24} />

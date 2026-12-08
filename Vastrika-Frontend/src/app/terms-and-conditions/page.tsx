@@ -27,7 +27,7 @@ export default function TermsAndConditionsPage() {
           <div className="prose prose-lg max-w-none text-[#374151]">
 
             <p className="text-base">
-              Welcome to <strong className="text-[#F4762D]">Vastrika TRADE PRIVATE LIMITED</strong>. By accessing and using our services,
+              Welcome to <strong className="text-[#E63946]">Vastrika TRADE PRIVATE LIMITED</strong>. By accessing and using our services,
               you accept and agree to be bound by the terms and provisions of this agreement. If you do not agree to these terms,
               please do not use our services.
             </p>
@@ -208,7 +208,7 @@ export default function TermsAndConditionsPage() {
                 <strong>Name:</strong> Grievance Officer - Vastrika TRADE PRIVATE LIMITED
               </p>
               <p className="text-base">
-                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#F4762D] hover:underline">Info@Vastrika.com</a>
+                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#E63946] hover:underline">Info@Vastrika.com</a>
               </p>
               <p className="text-base">
                 <strong>Phone:</strong> +91-7217890016, 9217765016
@@ -231,7 +231,7 @@ export default function TermsAndConditionsPage() {
                 <strong>Vastrika TRADE PRIVATE LIMITED</strong>
               </p>
               <p className="text-base">
-                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#F4762D] hover:underline">Info@Vastrika.com</a>
+                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#E63946] hover:underline">Info@Vastrika.com</a>
               </p>
               <p className="text-base">
                 <strong>Phone:</strong> +91-7217890016, 9217765016

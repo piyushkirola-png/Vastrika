@@ -30,17 +30,17 @@ const Footer = () => {
           <div className="lg:col-span-2" data-aos="fade-right">
             <div className="flex items-center space-x-2 mb-4">
               {/* Gold Diamond Logo */}
-              <div className="w-10 h-10 bg-[#F4762D] rounded-lg flex items-center justify-center">
+              <div className="w-10 h-10 bg-[#E63946] rounded-lg flex items-center justify-center">
                 <span className="text-[#1A1A2E] font-heading text-sm font-bold">DV</span>
               </div>
               <span className="font-heading text-xl font-bold text-[#1A1A2E]">
-                Vastrika<span className="text-[#F4762D]"></span>
+                Vastrika<span className="text-[#E63946]"></span>
               </span>
             </div>
             <p className="text-sm text-[#7A7A7A] mb-4">
               Premium fashion clothing, casual wear, ethnic wear, jeans, and curated style essentials for every occasion.
             </p>
-            <p className="text-sm font-medium text-[#F4762D] mb-6">
+            <p className="text-sm font-medium text-[#E63946] mb-6">
               ✦ Curated with love for your home ✦
             </p>
 
@@ -52,13 +52,13 @@ const Footer = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
-                  className="flex-1 px-3 py-2 text-sm border border-[#E8E4E0] rounded-md bg-[#FAFAFA] text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#F4762D]"
+                  className="flex-1 px-3 py-2 text-sm border border-[#E8E4E0] rounded-md bg-[#FAFAFA] text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
                   required
                 />
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="px-4 py-2 bg-[#F4762D] text-[#1A1A2E] text-sm font-medium rounded-md hover:scale-[0.97] transition-smooth disabled:opacity-50"
+                  className="px-4 py-2 bg-[#E63946] text-[#1A1A2E] text-sm font-medium rounded-md hover:scale-[0.97] transition-smooth disabled:opacity-50"
                 >
                   {isLoading ? 'Subscribing...' : 'Subscribe'}
                 </button>
@@ -71,11 +71,11 @@ const Footer = () => {
           <div data-aos="fade-up">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Home</Link></li>
-              <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shop</Link></li>
-              {/* <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Categories</Link></li> */}
-              <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">About Us</Link></li>
-              <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Contact Us</Link></li>
+              <li><Link href="/" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Home</Link></li>
+              <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shop</Link></li>
+              {/* <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Categories</Link></li> */}
+              <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">About Us</Link></li>
+              <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Contact Us</Link></li>
             </ul>
           </div>
 
@@ -83,10 +83,10 @@ const Footer = () => {
           <div data-aos="fade-up">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Categories</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Apparel</Link></li>
-              <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Footwear</Link></li>
-              <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Apparel</Link></li>
-              <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Footwear</Link></li>
+              <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Apparel</Link></li>
+              <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Footwear</Link></li>
+              <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Apparel</Link></li>
+              <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Footwear</Link></li>
             </ul>
           </div>
 
@@ -94,12 +94,12 @@ const Footer = () => {
           <div data-aos="fade-up">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Support</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">FAQs</Link></li>
-              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shipping & Delivery</Link></li>
-              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Return & Refund Policy</Link></li>
-              <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Order Tracking</Link></li>
-              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Privacy Policy</Link></li>
-              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Terms & Conditions</Link></li>
+              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">FAQs</Link></li>
+              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shipping & Delivery</Link></li>
+              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Return & Refund Policy</Link></li>
+              <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Order Tracking</Link></li>
+              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Privacy Policy</Link></li>
+              <li><Link href="#" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Terms & Conditions</Link></li>
             </ul>
           </div>
 
@@ -112,10 +112,10 @@ const Footer = () => {
               <p className="flex items-center gap-2"><Icon name="ClockIcon" size={16} />Mon-Sat: 10 AM - 7 PM</p>
             </div>
             <div className="flex space-x-2">
-              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#F4762D] hover:text-[#1A1A2E] transition-smooth"><Icon name="ShareIcon" size={16} /></a>
-              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#F4762D] hover:text-[#1A1A2E] transition-smooth"><Icon name="CameraIcon" size={16} /></a>
-              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#F4762D] hover:text-[#1A1A2E] transition-smooth"><Icon name="ChatBubbleLeftRightIcon" size={16} /></a>
-              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#F4762D] hover:text-[#1A1A2E] transition-smooth"><Icon name="BuildingOfficeIcon" size={16} /></a>
+              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#E63946] hover:text-[#1A1A2E] transition-smooth"><Icon name="ShareIcon" size={16} /></a>
+              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#E63946] hover:text-[#1A1A2E] transition-smooth"><Icon name="CameraIcon" size={16} /></a>
+              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#E63946] hover:text-[#1A1A2E] transition-smooth"><Icon name="ChatBubbleLeftRightIcon" size={16} /></a>
+              <a href="#" className="p-2 bg-[#FAFAFA] rounded-md hover:bg-[#E63946] hover:text-[#1A1A2E] transition-smooth"><Icon name="BuildingOfficeIcon" size={16} /></a>
             </div>
           </div>
         </div>

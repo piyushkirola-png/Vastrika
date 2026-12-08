@@ -92,7 +92,7 @@ const BestSellers = () => {
                 />
               </div>
 
-              <h3 className="mt-2 text-sm font-semibold text-[#1A1A2E] group-hover:text-[#F4762D] transition-colors line-clamp-1">
+              <h3 className="mt-2 text-sm font-semibold text-[#1A1A2E] group-hover:text-[#E63946] transition-colors line-clamp-1">
                 {item.title}
               </h3>
 
@@ -100,7 +100,7 @@ const BestSellers = () => {
                 {item.options}
               </p>
 
-              <p className="text-xs text-[#F4762D] font-medium mt-0.5">
+              <p className="text-xs text-[#E63946] font-medium mt-0.5">
                 {item.price}
               </p>
             </Link>
@@ -111,7 +111,7 @@ const BestSellers = () => {
         <div className="mt-6 text-center">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 text-sm font-medium text-[#F4762D] hover:text-[#D45A15] transition-colors"
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#E63946] hover:text-[#D45A15] transition-colors"
           >
             <svg
               className="w-5 h-5"

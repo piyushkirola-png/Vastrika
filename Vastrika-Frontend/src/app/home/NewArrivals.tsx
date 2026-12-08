@@ -38,7 +38,7 @@ const NewArrivals = () => {
           </h2>
           <Link
             href="/products"
-            className="text-sm font-medium text-[#F4762D] hover:text-[#D45A15] transition-colors"
+            className="text-sm font-medium text-[#E63946] hover:text-[#D45A15] transition-colors"
           >
             View All →
           </Link>
@@ -90,7 +90,7 @@ const NewArrivals = () => {
                     sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 16vw"
                   />
                 </div>
-                <h3 className="mt-3 text-sm font-semibold text-[#1A1A2E] group-hover:text-[#F4762D] transition-colors line-clamp-1">
+                <h3 className="mt-3 text-sm font-semibold text-[#1A1A2E] group-hover:text-[#E63946] transition-colors line-clamp-1">
                   {product.name}
                 </h3>
                 <p className="text-xs text-[#7A7A7A]">{product.category}</p>

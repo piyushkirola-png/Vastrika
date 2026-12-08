@@ -31,7 +31,7 @@ function SuccessRedirectContent() {
       <p className="mt-2 text-[#6B7280] text-center max-w-md">
         Your order has been placed. Redirecting...
       </p>
-      <div className="mt-6 flex items-center gap-2 text-[#F4762D]">
+      <div className="mt-6 flex items-center gap-2 text-[#E63946]">
         <Icon name="ArrowPathIcon" size={20} className="animate-spin" />
         <span className="text-sm font-medium">Loading order details...</span>
       </div>
@@ -44,7 +44,7 @@ export default function PaymentSuccessPage() {
     <Suspense
       fallback={
         <div className="flex flex-col items-center justify-center min-h-screen p-4 bg-[#FAFAFA]">
-          <div className="w-16 h-16 border-4 border-[#F4762D] border-t-transparent rounded-full animate-spin"></div>
+          <div className="w-16 h-16 border-4 border-[#E63946] border-t-transparent rounded-full animate-spin"></div>
           <p className="mt-4 text-lg font-medium text-[#1A2A3A]">Loading...</p>
         </div>
       }

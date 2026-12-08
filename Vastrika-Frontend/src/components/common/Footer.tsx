@@ -40,7 +40,7 @@ const Footer = () => {
             <p className="text-sm text-[#7A7A7A] mb-4">
               Premium fashion clothing, casual wear, ethnic wear, jeans, and curated style essentials for every occasion.
             </p>
-            <p className="text-sm font-medium text-[#F4762D] mb-6">
+            <p className="text-sm font-medium text-[#E63946] mb-6">
               ✦ Curated with love for your home ✦
             </p>
 
@@ -52,13 +52,13 @@ const Footer = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
-                  className="flex-1 px-3 py-2 text-sm border border-[#E8E4E0] rounded-md bg-[#FAFAFA] text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#F4762D]"
+                  className="flex-1 px-3 py-2 text-sm border border-[#E8E4E0] rounded-md bg-[#FAFAFA] text-[#1A1A2E] placeholder:text-[#7A7A7A] focus:outline-none focus:ring-2 focus:ring-[#E63946]"
                   required
                 />
                 <button
                   type="submit"
                   disabled={isLoading}
-                  className="px-4 py-2 bg-[#F4762D] text-[#1A1A2E] text-sm font-medium rounded-md hover:scale-[0.97] hover:bg-[#D45A15] transition-smooth disabled:opacity-50"
+                  className="px-4 py-2 bg-[#E63946] text-[#1A1A2E] text-sm font-medium rounded-md hover:scale-[0.97] hover:bg-[#D45A15] transition-smooth disabled:opacity-50"
                 >
                   {isLoading ? 'Subscribing...' : 'Subscribe'}
                 </button>
@@ -78,11 +78,11 @@ const Footer = () => {
             </button>
             {openSection === 'quickLinks' && (
               <ul className="mt-2 space-y-2 text-sm">
-                <li><Link href="/" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Home</Link></li>
-                <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shop</Link></li>
-                {/* <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Categories</Link></li> */}
-                <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">About Us</Link></li>
-                <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Contact Us</Link></li>
+                <li><Link href="/" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Home</Link></li>
+                <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shop</Link></li>
+                {/* <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Categories</Link></li> */}
+                <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">About Us</Link></li>
+                <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Contact Us</Link></li>
               </ul>
             )}
           </div>
@@ -97,10 +97,10 @@ const Footer = () => {
             </button>
             {openSection === 'categories' && (
               <ul className="mt-2 space-y-2 text-sm">
-                <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Apparel</Link></li>
-                <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Footwear</Link></li>
-                <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Apparel</Link></li>
-                <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Footwear</Link></li>
+                <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Apparel</Link></li>
+                <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Footwear</Link></li>
+                <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Apparel</Link></li>
+                <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Footwear</Link></li>
               </ul>
             )}
           </div>
@@ -115,12 +115,12 @@ const Footer = () => {
             </button>
             {openSection === 'support' && (
               <ul className="mt-2 space-y-2 text-sm">
-                <li><Link href="/faqs" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">FAQs</Link></li>
-                <li><Link href="/shipping-delivery" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shipping & Delivery</Link></li>
-                <li><Link href="/return-policy" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Return & Refund Policy</Link></li>
-                <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Order Tracking</Link></li>
-                <li><Link href="/privacy-policy" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Privacy Policy</Link></li>
-                <li><Link href="/terms-and-conditions" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Terms & Conditions</Link></li>
+                <li><Link href="/faqs" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">FAQs</Link></li>
+                <li><Link href="/shipping-delivery" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shipping & Delivery</Link></li>
+                <li><Link href="/return-policy" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Return & Refund Policy</Link></li>
+                <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Order Tracking</Link></li>
+                <li><Link href="/privacy-policy" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Privacy Policy</Link></li>
+                <li><Link href="/terms-and-conditions" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Terms & Conditions</Link></li>
               </ul>
             )}
           </div>
@@ -129,34 +129,34 @@ const Footer = () => {
           <div className="hidden lg:block">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Home</Link></li>
-              <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shop</Link></li>
-              <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">About Us</Link></li>
-              <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Contact Us</Link></li>
+              <li><Link href="/" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Home</Link></li>
+              <li><Link href="/products" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shop</Link></li>
+              <li><Link href="/about" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">About Us</Link></li>
+              <li><Link href="/contact" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Contact Us</Link></li>
             </ul>
           </div>
 
           <div className="hidden lg:block">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Categories</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Apparel</Link></li>
-              <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Footwear</Link></li>
-              <li><Link href="/products/men-accessories" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Men Accessories</Link></li>
-              <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Apparel</Link></li>
-              <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Footwear</Link></li>
-              <li><Link href="/products/women-accessories" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Women Accessories</Link></li>
+              <li><Link href="/products/men-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Apparel</Link></li>
+              <li><Link href="/products/men-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Footwear</Link></li>
+              <li><Link href="/products/men-accessories" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Men Accessories</Link></li>
+              <li><Link href="/products/women-apparel" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Apparel</Link></li>
+              <li><Link href="/products/women-footwear" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Footwear</Link></li>
+              <li><Link href="/products/women-accessories" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Women Accessories</Link></li>
             </ul>
           </div>
 
           <div className="hidden lg:block">
             <h4 className="font-semibold text-[#1A1A2E] mb-4">Support</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/faqs" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">FAQs</Link></li>
-              <li><Link href="/shipping-delivery" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Shipping & Delivery</Link></li>
-              <li><Link href="/return-policy" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Return & Refund Policy</Link></li>
-              <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Order Tracking</Link></li>
-              <li><Link href="/privacy-policy" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Privacy Policy</Link></li>
-              <li><Link href="/terms-and-conditions" className="text-[#7A7A7A] hover:text-[#F4762D] transition-smooth">Terms & Conditions</Link></li>
+              <li><Link href="/faqs" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">FAQs</Link></li>
+              <li><Link href="/shipping-delivery" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Shipping & Delivery</Link></li>
+              <li><Link href="/return-policy" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Return & Refund Policy</Link></li>
+              <li><Link href="/order-tracking" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Order Tracking</Link></li>
+              <li><Link href="/privacy-policy" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Privacy Policy</Link></li>
+              <li><Link href="/terms-and-conditions" className="text-[#7A7A7A] hover:text-[#E63946] transition-smooth">Terms & Conditions</Link></li>
             </ul>
           </div>
 

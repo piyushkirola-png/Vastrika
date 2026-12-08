@@ -19,7 +19,7 @@ export default function ProductDetailsPage() {
           <Suspense fallback={
             <div className="flex items-center justify-center py-16">
               <div className="text-center">
-                <div className="h-8 w-8 animate-spin rounded-full border-4 border-[#F4762D] border-t-transparent mx-auto mb-4"></div>
+                <div className="h-8 w-8 animate-spin rounded-full border-4 border-[#E63946] border-t-transparent mx-auto mb-4"></div>
                 <p className="text-[#7A7A7A]">Loading product details...</p>
               </div>
             </div>
@@ -46,10 +46,10 @@ export default function ProductDetailsPage() {
                 Quick Links
               </h3>
               <ul className="space-y-2 text-sm text-[#7A7A7A]">
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">About Us</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Contact</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Bulk Orders</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Track Order</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">About Us</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Contact</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Bulk Orders</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Track Order</li>
               </ul>
             </div>
             <div>
@@ -57,10 +57,10 @@ export default function ProductDetailsPage() {
                 Customer Service
               </h3>
               <ul className="space-y-2 text-sm text-[#7A7A7A]">
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Shipping Policy</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Return Policy</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">Warranty Info</li>
-                <li className="hover:text-[#F4762D] cursor-pointer transition-colors">FAQs</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Shipping Policy</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Return Policy</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">Warranty Info</li>
+                <li className="hover:text-[#E63946] cursor-pointer transition-colors">FAQs</li>
               </ul>
             </div>
             <div>

@@ -78,7 +78,7 @@ export default function AboutPage() {
     <div className="bg-[#FAFAFA]">
 
       {/* Hero Section */}
-      <div className="bg-gradient-to-br from-[#1A1A2E]/5 via-[#F4762D]/10 to-[#FAFAFA] py-12 sm:py-16">
+      <div className="bg-gradient-to-br from-[#1A1A2E]/5 via-[#E63946]/10 to-[#FAFAFA] py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 text-center">
           <div className="mb-4 flex items-center justify-center gap-3">
             <div className="w-14 h-14 rounded-xl flex items-center justify-center shadow-md overflow-hidden bg-white p-1">
@@ -91,7 +91,7 @@ export default function AboutPage() {
               />
             </div>
             <span className="font-heading text-3xl font-bold text-[#1A1A2E]">
-              Vastrika<span className="text-[#F4762D]"></span>
+              Vastrika<span className="text-[#E63946]"></span>
             </span>
           </div>
           <h1 className="font-heading text-4xl font-bold text-[#1A1A2E] sm:text-5xl">
@@ -102,7 +102,7 @@ export default function AboutPage() {
             Vastrika is your destination for premium fashion clothing, casual wear,
             ethnic wear, jeans, and curated style essentials.
           </p>
-          <p className="mt-3 text-base font-semibold text-[#F4762D]">
+          <p className="mt-3 text-base font-semibold text-[#E63946]">
             ✦ Curated with love for your style ✦
           </p>
         </div>
@@ -114,7 +114,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 text-center">
             {stats.map((s) => (
               <div key={s.label}>
-                <p className="font-heading text-4xl font-bold text-[#F4762D]">{s.value}</p>
+                <p className="font-heading text-4xl font-bold text-[#E63946]">{s.value}</p>
                 <p className="mt-1 text-sm text-[#7A7A7A]">{s.label}</p>
               </div>
             ))}
@@ -193,7 +193,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <p className="text-[#7A7A7A]">Phone</p>
-                <a href="tel:+917217890016" className="font-semibold text-[#F4762D] hover:underline">
+                <a href="tel:+917217890016" className="font-semibold text-[#E63946] hover:underline">
                   +91-7217890016, 9217765016
                 </a>
               </div>
@@ -205,7 +205,7 @@ export default function AboutPage() {
             <div className="pt-2 border-t border-[#E8E4E0] flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 rounded-md bg-[#F4762D] px-4 py-2 text-sm font-medium text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
+                className="inline-flex items-center gap-2 rounded-md bg-[#E63946] px-4 py-2 text-sm font-medium text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
               >
                 <Icon name="PhoneIcon" size={15} />
                 Get in Touch
@@ -237,8 +237,8 @@ export default function AboutPage() {
                 key={v.title}
                 className="rounded-xl border border-[#E8E4E0] bg-white p-6 shadow-sm transition-smooth hover:shadow-md"
               >
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#F4762D]/10">
-                  <Icon name={v.icon as any} size={24} className="text-[#F4762D]" />
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#E63946]/10">
+                  <Icon name={v.icon as any} size={24} className="text-[#E63946]" />
                 </div>
                 <h3 className="font-semibold text-[#1A1A2E]">{v.title}</h3>
                 <p className="mt-2 text-sm text-[#7A7A7A] leading-relaxed">{v.desc}</p>
@@ -262,12 +262,12 @@ export default function AboutPage() {
             >
               <div className={`flex-1 pl-14 sm:pl-0 ${i % 2 === 0 ? 'sm:pr-12 sm:text-right' : 'sm:pl-12'}`}>
                 <div className="rounded-lg border border-[#E8E4E0] bg-white p-4 shadow-sm">
-                  <span className="text-xs font-bold text-[#F4762D] uppercase tracking-wide">{item.year}</span>
+                  <span className="text-xs font-bold text-[#E63946] uppercase tracking-wide">{item.year}</span>
                   <h3 className="mt-1 font-semibold text-[#1A1A2E]">{item.title}</h3>
                   <p className="mt-1 text-sm text-[#7A7A7A]">{item.desc}</p>
                 </div>
               </div>
-              <div className="absolute left-3.5 top-4 flex h-4 w-4 items-center justify-center rounded-full bg-[#F4762D] ring-4 ring-[#FAFAFA] sm:left-[calc(50%-8px)]" />
+              <div className="absolute left-3.5 top-4 flex h-4 w-4 items-center justify-center rounded-full bg-[#E63946] ring-4 ring-[#FAFAFA] sm:left-[calc(50%-8px)]" />
             </div>
           ))}
         </div>
@@ -289,7 +289,7 @@ export default function AboutPage() {
               <Link
                 key={cat.name}
                 href={`/products`}
-                className="flex items-center gap-3 rounded-lg border border-[#E8E4E0] bg-white px-4 py-3 text-sm font-medium text-[#1A1A2E] shadow-sm transition-smooth hover:bg-[#F4762D] hover:text-[#1A1A2E] hover:border-[#F4762D] hover:shadow-md"
+                className="flex items-center gap-3 rounded-lg border border-[#E8E4E0] bg-white px-4 py-3 text-sm font-medium text-[#1A1A2E] shadow-sm transition-smooth hover:bg-[#E63946] hover:text-[#1A1A2E] hover:border-[#E63946] hover:shadow-md"
               >
                 <Icon name={cat.icon as any} size={18} className="flex-shrink-0" />
                 {cat.name}
@@ -299,7 +299,7 @@ export default function AboutPage() {
           <div className="mt-8 text-center">
             <Link
               href="/products"
-              className="inline-flex items-center gap-2 rounded-md bg-[#F4762D] px-6 py-3 font-medium text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
+              className="inline-flex items-center gap-2 rounded-md bg-[#E63946] px-6 py-3 font-medium text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
             >
               <Icon name="ShoppingBagIcon" size={18} />
               Browse Full Catalogue
@@ -321,7 +321,7 @@ export default function AboutPage() {
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link
               href="/products"
-              className="rounded-md bg-[#F4762D] px-6 py-2.5 text-sm font-semibold text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
+              className="rounded-md bg-[#E63946] px-6 py-2.5 text-sm font-semibold text-[#1A1A2E] transition-smooth hover:scale-[0.97] hover:bg-[#D45A15]"
             >
               Shop Now
             </Link>

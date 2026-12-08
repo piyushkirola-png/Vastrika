@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
           <div className="prose prose-lg max-w-none text-[#374151]">
 
             <p className="text-base">
-              At <strong className="text-[#F4762D]">Vastrika TRADE PRIVATE LIMITED</strong>, we value your privacy and are committed to protecting your personal information.
+              At <strong className="text-[#E63946]">Vastrika TRADE PRIVATE LIMITED</strong>, we value your privacy and are committed to protecting your personal information.
               This policy describes how we collect, use, and safeguard your data through our ecommerce store, mobile application, and social platforms.
               It also explains the purpose of data collection and your rights regarding sharing personal information. We undertake the responsibility to safeguard
               your data under the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 by the Government of India.
@@ -223,7 +223,7 @@ export default function PrivacyPolicyPage() {
                 <strong>Name:</strong> Grievance Officer - Vastrika TRADE PRIVATE LIMITED
               </p>
               <p className="text-base">
-                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#F4762D] hover:underline">Info@Vastrika.com</a>
+                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#E63946] hover:underline">Info@Vastrika.com</a>
               </p>
               <p className="text-base">
                 <strong>Phone:</strong> +91-7217890016, 9217765016
@@ -246,7 +246,7 @@ export default function PrivacyPolicyPage() {
                 <strong>Vastrika TRADE PRIVATE LIMITED</strong>
               </p>
               <p className="text-base">
-                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#F4762D] hover:underline">Info@Vastrika.com</a>
+                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#E63946] hover:underline">Info@Vastrika.com</a>
               </p>
               <p className="text-base">
                 <strong>Phone:</strong> +91-7217890016, 9217765016

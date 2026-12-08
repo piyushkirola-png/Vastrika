@@ -19,7 +19,7 @@ const OccasionGrid = () => {
           </h2>
           <Link
             href="/products"
-            className="text-sm font-medium text-[#F4762D] hover:text-[#D45A15] transition-colors"
+            className="text-sm font-medium text-[#E63946] hover:text-[#D45A15] transition-colors"
           >
             View All →
           </Link>

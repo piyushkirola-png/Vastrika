@@ -72,7 +72,7 @@ const Header = () => {
               className="w-8 h-8 object-contain"
             />
             <span className="font-heading text-lg font-bold text-[#1A1A2E]">
-              Vastrika<span className="text-[#F4762D]"></span>
+              Vastrika<span className="text-[#E63946]"></span>
             </span>
             <span className="ml-2 text-xs bg-primary/10 text-primary px-2 py-1 rounded-full font-medium">
               Admin
@@ -101,7 +101,7 @@ const Header = () => {
               priority
             />
             <span className="font-heading text-lg font-bold text-[#1A1A2E] md:text-xl hidden sm:block">
-              Vastrika<span className="text-[#F4762D]"></span>
+              Vastrika<span className="text-[#E63946]"></span>
             </span>
           </Link>
 
@@ -113,7 +113,7 @@ const Header = () => {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-sm font-medium transition-smooth hover:text-[#F4762D] ${isActive ? 'text-[#F4762D]' : 'text-[#1A1A2E]'
+                  className={`text-sm font-medium transition-smooth hover:text-[#E63946] ${isActive ? 'text-[#E63946]' : 'text-[#1A1A2E]'
                     }`}
                 >
                   {link.label}
@@ -129,7 +129,7 @@ const Header = () => {
               <input
                 type="text"
                 placeholder="Search products..."
-                className="px-3 py-1.5 text-sm border border-[#E8E4E0] rounded-full focus:outline-none focus:border-[#F4762D] transition-colors w-40 lg:w-56"
+                className="px-3 py-1.5 text-sm border border-[#E8E4E0] rounded-full focus:outline-none focus:border-[#E63946] transition-colors w-40 lg:w-56"
               />
             </div>
 
@@ -148,7 +148,7 @@ const Header = () => {
             >
               <Icon name="ShoppingBagIcon" size={20} className="text-[#1A1A2E]" />
               {totalItems > 0 && (
-                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#F4762D] text-[#1A1A2E] text-xs font-bold">
+                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#E63946] text-[#1A1A2E] text-xs font-bold">
                   {totalItems > 9 ? '9+' : totalItems}
                 </span>
               )}
@@ -160,7 +160,7 @@ const Header = () => {
                   onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                   className="flex items-center gap-2 p-2 rounded-full hover:bg-[#F0EDEA] transition-smooth"
                 >
-                  <div className="h-8 w-8 rounded-full bg-[#F4762D] flex items-center justify-center text-[#1A1A2E] font-semibold text-sm">
+                  <div className="h-8 w-8 rounded-full bg-[#E63946] flex items-center justify-center text-[#1A1A2E] font-semibold text-sm">
                     {userName.charAt(0).toUpperCase()}
                   </div>
                 </button>
@@ -213,7 +213,7 @@ const Header = () => {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`block text-sm font-medium transition-smooth ${isActive ? 'text-[#F4762D]' : 'text-[#1A1A2E]'
+                  className={`block text-sm font-medium transition-smooth ${isActive ? 'text-[#E63946]' : 'text-[#1A1A2E]'
                     }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
@@ -232,7 +232,7 @@ const Header = () => {
               ) : (
                 <Link
                   href="/login"
-                  className="block text-sm font-medium text-[#F4762D] transition-smooth"
+                  className="block text-sm font-medium text-[#E63946] transition-smooth"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   Sign In

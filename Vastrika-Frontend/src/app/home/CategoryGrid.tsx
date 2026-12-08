@@ -21,7 +21,7 @@ const CategoryGrid = () => {
           </h2>
           <Link
             href="/products"
-            className="text-sm font-medium text-[#F4762D] hover:text-[#D45A15] transition-colors"
+            className="text-sm font-medium text-[#E63946] hover:text-[#D45A15] transition-colors"
           >
             View All →
           </Link>
@@ -56,7 +56,7 @@ const CategoryGrid = () => {
                   }}
                 />
               </div>
-              <h3 className="mt-2 text-xs md:text-sm font-medium text-center text-[#1A1A2E] group-hover:text-[#F4762D] transition-colors">
+              <h3 className="mt-2 text-xs md:text-sm font-medium text-center text-[#1A1A2E] group-hover:text-[#E63946] transition-colors">
                 {category.name}
               </h3>
             </Link>
@@ -67,7 +67,7 @@ const CategoryGrid = () => {
         <div className="mt-6 text-center">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 text-sm font-medium text-[#F4762D] hover:text-[#D45A15] transition-colors"
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#E63946] hover:text-[#D45A15] transition-colors"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />

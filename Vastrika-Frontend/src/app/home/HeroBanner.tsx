@@ -22,7 +22,7 @@ const HeroBanner = () => {
       <div className="absolute inset-0 z-10 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
 
       {/* Decorative Gold Line */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#F4762D] via-[#FFD78A] to-[#F4762D] z-20"></div>
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#E63946] via-[#FFD78A] to-[#E63946] z-20"></div>
 
       {/* Left-Aligned Content */}
       <div className="relative z-20 flex items-center min-h-[500px] md:min-h-[600px] lg:min-h-[680px] px-6 md:px-12 lg:px-24">
@@ -36,7 +36,7 @@ const HeroBanner = () => {
           </h1>
 
           {/* SHOP THE EDIT - Orange (brighter) */}
-          <p className="mt-8 text-base md:text-xl font-bold text-[#F4762D] tracking-[0.4em] uppercase drop-shadow-md">
+          <p className="mt-8 text-base md:text-xl font-bold text-[#E63946] tracking-[0.4em] uppercase drop-shadow-md">
             Shop The Edit
           </p>
 
@@ -44,7 +44,7 @@ const HeroBanner = () => {
           <div className="mt-8">
             <Link
               href="/products"
-              className="inline-flex items-center justify-center px-10 py-3.5 bg-[#F4762D] text-white font-bold text-sm md:text-base tracking-wider uppercase rounded-full hover:bg-[#D45A15] transition-all duration-300 shadow-2xl hover:scale-105"
+              className="inline-flex items-center justify-center px-10 py-3.5 bg-[#E63946] text-white font-bold text-sm md:text-base tracking-wider uppercase rounded-full hover:bg-[#D45A15] transition-all duration-300 shadow-2xl hover:scale-105"
             >
               Discover Now
             </Link>

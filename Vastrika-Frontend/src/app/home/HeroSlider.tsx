@@ -30,7 +30,7 @@ const slides: Slide[] = [
     buttonText: 'SHOP NOW',
     link: '/products',
     buttonClass:
-      'bg-white text-[#1A1A2E] hover:bg-[#F4762D] hover:text-white',
+      'bg-white text-[#1A1A2E] hover:bg-[#E63946] hover:text-white',
     position: 'top-right',
   },
   {
@@ -51,7 +51,7 @@ const slides: Slide[] = [
     buttonText: 'DISCOVER NOW',
     link: '/products',
     buttonClass:
-      'bg-white text-[#1A1A2E] hover:bg-[#F4762D] hover:text-white',
+      'bg-white text-[#1A1A2E] hover:bg-[#E63946] hover:text-white',
     position: 'bottom-right',
   },
   {
@@ -178,7 +178,7 @@ const HeroSlider = () => {
                 aria-label={`Go to slide ${i + 1}`}
                 className={`transition-all duration-300 rounded-full ${
                   i === current
-                    ? 'w-5 sm:w-6 h-1.5 bg-[#F4762D]'
+                    ? 'w-5 sm:w-6 h-1.5 bg-[#E63946]'
                     : 'w-1.5 h-1.5 bg-white/70 hover:bg-white'
                 }`}
               />

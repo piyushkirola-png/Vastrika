@@ -287,7 +287,7 @@ export default function CouponsPage() {
       <div className="flex-1 p-6">
         <Breadcrumb />
         <div className="flex items-center justify-center h-64">
-          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#F4762D]"></div>
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#E63946]"></div>
         </div>
       </div>
     );
@@ -308,7 +308,7 @@ export default function CouponsPage() {
               fetchCoupons();
               fetchStats();
             }}
-            className="bg-[#F4762D] text-white px-6 py-2 rounded-lg hover:bg-[#D45A15] transition-all"
+            className="bg-[#E63946] text-white px-6 py-2 rounded-lg hover:bg-[#D45A15] transition-all"
           >
             Retry
           </button>
@@ -325,7 +325,7 @@ export default function CouponsPage() {
           <h1 className="text-3xl font-bold text-[#1A1A2E]">Coupons Management</h1>
           <button
             onClick={() => setShowForm(true)}
-            className="bg-[#F4762D] text-white px-4 py-2 rounded-lg hover:bg-[#D45A15] flex items-center gap-2"
+            className="bg-[#E63946] text-white px-4 py-2 rounded-lg hover:bg-[#D45A15] flex items-center gap-2"
           >
             <Plus className="w-4 h-4" />
             Add Coupon
@@ -509,7 +509,7 @@ export default function CouponsPage() {
                     </button>
                     <button
                       type="submit"
-                      className="px-3 py-1.5 bg-[#F4762D] text-white rounded-lg hover:bg-[#D45A15] text-sm"
+                      className="px-3 py-1.5 bg-[#E63946] text-white rounded-lg hover:bg-[#D45A15] text-sm"
                     >
                       {editingCoupon ? 'Update' : 'Create'}
                     </button>

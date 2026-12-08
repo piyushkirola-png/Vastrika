@@ -8,19 +8,26 @@ const ADMIN_MOBILE = "9999999999";
 
 const CATEGORIES = [
   { name: "Men Apparel", slug: "men-apparel" },
+  { name: "Men Jackets", slug: "men-jackets" },
+  { name: "Men Hoodies", slug: "men-hoodies" },
   { name: "Men Footwear", slug: "men-footwear" },
   { name: "Women Apparel", slug: "women-apparel" },
+  { name: "Women Jackets", slug: "women-jackets" },
+  { name: "Women Hoodies", slug: "women-hoodies" },
   { name: "Women Footwear", slug: "women-footwear" },
   { name: "Men Accessories", slug: "men-accessories" },
   { name: "Women Accessories", slug: "women-accessories" },
   { name: "Men Caps", slug: "men-caps" },
-  { name: "Women Watches", slug: "women-watches" },
+  { name: "Women Caps", slug: "women-caps" },
   { name: "Wedding", slug: "wedding" },
   { name: "Night Out", slug: "night-out" },
   { name: "Workwear", slug: "workwear" },
   { name: "Gym", slug: "gym" },
   { name: "Casual", slug: "casual" },
   { name: "Fall Tops", slug: "fall-tops" },
+  { name: "Travel Wear", slug: "travel-wear" },
+  { name: "Sports Wear", slug: "sports-wear" },
+  { name: "Lounge Wear", slug: "lounge-wear" },
 ];
 
 const BRANDS = [{ name: "Vastrika", slug: "Vastrika" }];

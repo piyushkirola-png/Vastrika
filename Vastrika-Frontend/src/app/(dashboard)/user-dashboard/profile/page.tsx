@@ -65,7 +65,7 @@ export default function ProfilePage() {
         <h1 className="text-3xl font-bold text-gray-900">My Profile</h1>
         <button
           onClick={() => setIsEditing(!isEditing)}
-          className="px-5 py-2.5 bg-[#F4762D] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition flex items-center gap-2 font-medium"
+          className="px-5 py-2.5 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition flex items-center gap-2 font-medium"
         >
           <Icon name={isEditing ? 'XMarkIcon' : 'PencilIcon'} size={18} />
           {isEditing ? 'Cancel' : 'Edit Profile'}
@@ -76,7 +76,7 @@ export default function ProfilePage() {
         <form onSubmit={handleSubmit}>
           <div className="flex flex-col items-center mb-8">
             <div className="relative">
-              <div className="w-32 h-32 rounded-full overflow-hidden bg-gray-100 border-4 border-[#F4762D]">
+              <div className="w-32 h-32 rounded-full overflow-hidden bg-gray-100 border-4 border-[#E63946]">
                 {imagePreview ? (
                   <Image 
                     src={imagePreview} 
@@ -86,13 +86,13 @@ export default function ProfilePage() {
                     className="object-cover w-full h-full" 
                   />
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center bg-[#F4762D] text-white text-4xl font-bold">
+                  <div className="w-full h-full flex items-center justify-center bg-[#E63946] text-white text-4xl font-bold">
                     {userInitial}
                   </div>
                 )}
               </div>
               {isEditing && (
-                <label className="absolute bottom-1 right-1 bg-[#F4762D] text-[#1A1A2E] p-2.5 rounded-full cursor-pointer hover:bg-[#D45A15] transition shadow-lg">
+                <label className="absolute bottom-1 right-1 bg-[#E63946] text-[#1A1A2E] p-2.5 rounded-full cursor-pointer hover:bg-[#D45A15] transition shadow-lg">
                   <Icon name="CameraIcon" size={18} />
                   <input type="file" accept="image/*" onChange={handleImageChange} className="hidden" />
                 </label>
@@ -110,7 +110,7 @@ export default function ProfilePage() {
                 value={formData.fullName}
                 onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#F4762D] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -121,7 +121,7 @@ export default function ProfilePage() {
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#F4762D] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -132,7 +132,7 @@ export default function ProfilePage() {
                 value={formData.mobile}
                 onChange={(e) => setFormData({ ...formData, mobile: e.target.value })}
                 disabled={!isEditing}
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#F4762D] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
+                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#E63946] focus:border-transparent disabled:bg-gray-50 disabled:text-gray-600 transition"
               />
             </div>
 
@@ -152,7 +152,7 @@ export default function ProfilePage() {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="px-8 py-3 bg-[#F4762D] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition font-medium disabled:opacity-50"
+                className="px-8 py-3 bg-[#E63946] text-[#1A1A2E] rounded-lg hover:bg-[#D45A15] transition font-medium disabled:opacity-50"
               >
                 {isLoading ? 'Saving...' : 'Save Changes'}
               </button>

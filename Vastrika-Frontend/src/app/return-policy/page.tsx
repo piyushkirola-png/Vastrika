@@ -26,7 +26,7 @@ export default function ReturnPolicyPage() {
           <div className="prose prose-lg max-w-none text-[#374151]">
 
             <p className="text-base">
-              At <strong className="text-[#F4762D]">Vastrika</strong>, we want you to be completely satisfied with your purchase.
+              At <strong className="text-[#E63946]">Vastrika</strong>, we want you to be completely satisfied with your purchase.
               If you are not entirely happy with your order, we are here to help. Please read our return policy carefully
               before initiating a return.
             </p>
@@ -129,7 +129,7 @@ export default function ReturnPolicyPage() {
             </p>
             <div className="mt-3 p-4 bg-[#F5F5F7] rounded-lg">
               <p className="text-base">
-                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#F4762D] hover:underline">Info@Vastrika.com</a>
+                <strong>Email:</strong> <a href="mailto:Info@Vastrika.com" className="text-[#E63946] hover:underline">Info@Vastrika.com</a>
               </p>
               <p className="text-base">
                 <strong>Phone:</strong> +91-7217890016, 9217765016
@@ -145,9 +145,9 @@ export default function ReturnPolicyPage() {
             <hr className="my-6 border-gray-200" />
 
             {/* Quick Tip */}
-            <div className="bg-[#FFF4E5] border border-[#F4762D] rounded-lg p-4">
+            <div className="bg-[#FFF4E5] border border-[#E63946] rounded-lg p-4">
               <p className="text-sm text-[#1A2A3A]">
-                <strong className="text-[#F4762D]">💡 Quick Tip:</strong> Please inspect your order immediately upon delivery.
+                <strong className="text-[#E63946]">💡 Quick Tip:</strong> Please inspect your order immediately upon delivery.
                 Report any issues within 48 hours to ensure faster resolution.
               </p>
             </div>

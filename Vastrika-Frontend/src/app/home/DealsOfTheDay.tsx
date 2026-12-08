@@ -56,7 +56,7 @@ const DealsOfTheDay = () => {
 
                 {/* Content */}
                 <div className="flex-1">
-                  <p className="text-sm md:text-base font-bold text-[#F4762D]">
+                  <p className="text-sm md:text-base font-bold text-[#E63946]">
                     {deal.discount}
                   </p>
 
@@ -64,7 +64,7 @@ const DealsOfTheDay = () => {
                     {deal.title}
                   </h3>
 
-                  <p className="text-[#F4762D] text-sm font-medium mt-2 group-hover:translate-x-1 transition-transform">
+                  <p className="text-[#E63946] text-sm font-medium mt-2 group-hover:translate-x-1 transition-transform">
                     Shop Now →
                   </p>
                 </div>
